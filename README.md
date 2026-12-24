@@ -1,4 +1,25 @@
+<p align="center"><img src="docs/portfolio/banner.svg" alt="Porco TTS"></p>
+
 # Porco TTS
+
+Leitor local de texto para Arch Linux, voltado a leitura por atalho sem depender de uma interface de nuvem.
+
+**Tecnologias:** Piper TTS · FFmpeg · Tesseract · Shell
+
+## Visão geral
+
+- Leitura de texto selecionado em X11 ou Wayland.
+- OCR de janela sob o cursor somente em X11, quando não há seleção.
+- Piper TTS com filtros FFmpeg e controle de velocidade.
+- Mesmo atalho para iniciar e interromper a leitura.
+
+## Demonstração
+
+![Porco TTS — demonstração](docs/portfolio/demonstracao.png)
+
+*Ilustração da experiência de leitura, sem capturar a tela ou reproduzir voz.*
+
+## Documentação técnica
 
 Local screen reader for Arch Linux using Piper TTS, with OCR support and voice filters.
 
